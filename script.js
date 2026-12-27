@@ -159,7 +159,6 @@ const nextSlide = currentSlide < cat.count ? currentSlide + 1 : 1;
 const preloadImg = new Image();
 preloadImg.decoding = "async";
 preloadImg.src = buildPath(cat, nextSlide);
-  };
 
   // Textos y contadores
   slideCounter.textContent = `${currentSlide} / ${cat.count}`;
