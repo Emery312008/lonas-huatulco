@@ -11,7 +11,7 @@ const CATEGORIES = [
     folder: "images/toldos",
     prefix: "toldos",
     count: 25,
-    ext: "jpg",
+    ext: "jpeg",
     theme: "robust"
   },
   {
@@ -22,7 +22,7 @@ const CATEGORIES = [
     folder: "images/lonas",
     prefix: "lonas",
     count: 10,
-    ext: "jpg",
+    ext: "jpeg",
     theme: "robust"
   },
   {
@@ -33,7 +33,7 @@ const CATEGORIES = [
     folder: "images/modulos",
     prefix: "modulos",
     count: 9,
-    ext: "jpg",
+    ext: "jpeg",
     theme: "robust"
   },
   {
@@ -44,7 +44,7 @@ const CATEGORIES = [
     folder: "images/cortinas",
     prefix: "cortinas",
     count: 18,
-    ext: "jpg",
+    ext: "jpeg",
     theme: "robust"
   },
   {
@@ -77,7 +77,7 @@ const CATEGORIES = [
     folder: "images/sillas-y-mesas",
     prefix: "sillas-y-mesas",
     count: 5,
-    ext: "jpg",
+    ext: "jpeg",
     theme: "sober"
   },
   {
@@ -149,16 +149,16 @@ function renderCatalog(scrollToSection = false) {
     btn.setAttribute("aria-selected", String(idx === activeCatIndex));
   });
 
-  // Imagen con respaldo automático .jpg <-> .jpeg
   carouselImage.dataset.fallback = "";
-  carouselImage.src = buildPath(cat, currentSlide);
-  carouselImage.alt = `${cat.label} ${currentSlide}`;
-  carouselImage.onerror = () => {
-    if (!carouselImage.dataset.fallback) {
-      carouselImage.dataset.fallback = "true";
-      const altExt = cat.ext === "jpg" ? "jpeg" : "jpg";
-      carouselImage.src = buildPath(cat, currentSlide, altExt);
-    }
+carouselImage.src = buildPath(cat, currentSlide);
+carouselImage.alt = `${cat.label} ${currentSlide}`;
+carouselImage.onerror = null;
+
+// Precarga suave de la siguiente imagen de la categoría
+const nextSlide = currentSlide < cat.count ? currentSlide + 1 : 1;
+const preloadImg = new Image();
+preloadImg.decoding = "async";
+preloadImg.src = buildPath(cat, nextSlide);
   };
 
   // Textos y contadores
