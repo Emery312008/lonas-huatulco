@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lonas Huatulco | Toldos, Lonas a Medida y Mobiliario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER BLANCO MINIMALISTA -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="#inicio" class="brand" aria-label="Inicio Lonas Huatulco">
+        <img src="images/Logo.webp" alt="Lonas Huatulco" class="logo-img" />
+      </a>
+
+
+      <div class="nav-right">
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ LATERAL DESPLEGABLE -->
+  <div id="menuOverlay" class="menu-overlay"></div>
+  <aside id="sideMenu" class="side-menu" aria-label="Menú lateral">
+    <button id="menuClose" class="close-btn" aria-label="Cerrar menú">×</button>
+    <img src="images/Logo.webp" alt="Lonas Huatulco" class="menu-logo" />
+    <ul class="side-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#servicios">Nuestros Servicios</a></li>
+      <li><a href="#localizacion">Localización</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="side-actions">
+      <a
+        href="https://wa.me/529581063501?text=Hola%20Lonas%20Huatulco%2C%20me%20interesa%20hacer%20una%20cotizaci%C3%B3n."
+        target="_blank"
+        rel="noopener"
+        class="btn btn-wa full"
+      >
+        Cotizar por WhatsApp
+      </a>
+      <button id="sideQuoteBtn" class="btn btn-msg full">Facebook Messenger</button>
+      <a id="sideFbLink" href="https://www.facebook.com/" target="_blank" rel="noopener" class="btn btn-fb full">
+        Facebook Página Oficial
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- PORTADA (HERO) CON DIFUMINADO -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" style="background-image: url('images/lonas/lonas-01.jpeg');"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">CONFIANZA Y CALIDAD</span>
+          <h1>Toldos, Lonas a<br />Medida y Mobiliario</h1>
+          <p>
+            Fabricación e instalación en Bahías de Huatulco con lona Oplex.
+            Estructuras, cortinas, fundas y renta de mobiliario para eventos.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-primary">Explorar Catálogo</a>
+            <a
+              id="heroWaBtn"
+              href="https://wa.me/529585834804?text=Hola%20Lonas%20Huatulco%2C%20me%20interesa%20hacer%20una%20cotizaci%C3%B3n."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-wa"
+            >
+              WhatsApp Cotizaciones
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="images/toldos/toldos-17.jpeg" alt="Toldo fabricado por Lonas Huatulco" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE CATÁLOGO (BARRA FLOTANTE + CARRUSEL + CAMBIO DE TEMA) -->
+    <section id="catalogo" class="catalog-section theme-robust">
+      <div class="category-bar-shell">
+        <div id="categoryTabs" class="category-bar" role="tablist" aria-label="Categorías de productos"></div>
+      </div>
+
+      <div class="carousel-shell">
+        <div class="carousel-stage">
+          <button id="prevSlide" class="carousel-arrow left" aria-label="Foto anterior">‹</button>
+
+          <div class="carousel-viewport watermark-wrap">
+            <div class="carousel-badges">
+              <span id="slideCounter" class="badge badge-counter">1 / 25</span>
+              <span id="materialBadge" class="badge badge-material">Duraflex 610 · 100% Impermeable y Protección UV</span>
+            </div>
+
+            <img id="carouselImage" src="" alt="Vista de categoría" />
+
+            <div class="carousel-caption">
+              <h2 id="categoryTitle">Toldos</h2>
+              <p id="categorySubtitle">Estructuras robustas de uso rudo para comercios y residencias</p>
+            </div>
+          </div>
+
+          <button id="nextSlide" class="carousel-arrow right" aria-label="Foto siguiente">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRUSEL INDEPENDIENTE "NUESTROS SERVICIOS" -->
+    <section id="servicios" class="services-section">
+      <div class="services-container">
+        <h2>Nuestros Servicios</h2>
+        <div class="services-row">
+          <button id="svcPrev" class="svc-arrow" aria-label="Anterior">‹</button>
+          <div id="servicesTrack" class="services-track"></div>
+          <button id="svcNext" class="svc-arrow" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER AZUL MARINO -->
+  <footer id="contacto" class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-info">
+        <h3>Lonas Huatulco</h3>
+        <p>Sector "T", Bahía Riscalillo No. 101 Mz. 7, Bahías de Huatulco, Oax.</p>
+        <p class="footer-contact-line">
+          <a href="tel:9585834804">Tel: 958 58 3 48 04</a>
+          <span>·</span>
+          <a href="mailto:lonas_huatulco@hotmail.com">lonas_huatulco@hotmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer-cta">
+        <h3>Cotiza Hoy Mismo</h3>
+        <div class="footer-buttons">
+          <a
+            id="whatsappFooterBtn"
+            href="https://wa.me/529581063501?text=Hola%20Lonas%20Huatulco%2C%20me%20interesa%20hacer%20una%20cotizaci%C3%B3n."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-wa btn-sm"
+          >
+            WhatsApp: 958 106 3501
+          </a>
+
+          <a id="footerFbLink" href="https://www.facebook.com/" target="_blank" rel="noopener" class="btn btn-fb btn-sm">
+            Facebook Página Oficial
+          </a>
+        </div>
+      </div>
+      <div id="localizacion" class="footer-map">
+  <h3>Localización</h3>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3839.607307974549!2d-96.14279762480668!3d15.771899747329185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85bf213e96b63ff7%3A0x46d36e089ff01da5!2sLonas%20Huatulco!5e0!3m2!1ses-419!2sus!4v1798338688219!5m2!1ses-419!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+    </div>
+  </footer>
+
+  <!-- MODAL PARA MENSAJE A MESSENGER -->
+  <div id="quoteModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="closeQuoteModal" class="close-btn" aria-label="Cerrar">×</button>
+      <h3 id="modalTitle">Cotiza tu trabajo</h3>
+      <p>Selecciona el servicio y escribe los detalles para enviarnos mensaje por Facebook Messenger.</p>
+      <label for="serviceSelect">Servicio de interés</label>
+      <select id="serviceSelect"></select>
+      <label for="quoteMessage">Mensaje</label>
+      <textarea id="quoteMessage" rows="3" placeholder="Hola, me interesa cotizar..."></textarea>
+      <button id="sendMessengerBtn" class="btn btn-msg full">Abrir Facebook Messenger</button>
+    </div>
+  </div>
+<!-- Visor de imagen en pantalla completa (Lightbox) -->
+<div id="lightboxModal" class="lightbox" aria-hidden="true">
+  <button id="lightboxClose" class="lightbox-close" aria-label="Cerrar">&times;</button>
+  <img id="lightboxImg" src="" alt="Vista ampliada">
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

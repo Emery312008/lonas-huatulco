@@ -1,0 +1,6 @@
+images - copia/
+images_wm/
+*.py
+__pycache__/
+.DS_Store
+Thumbs.db
